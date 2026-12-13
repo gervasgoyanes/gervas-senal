@@ -1,1 +1,24 @@
-2026-12-13T10:59:12Z-7670962220
+2026-12-13T14:03:03Z-7673687300
+pendientes: 22
+2026-12-10T16:05:47Z tema 1 https://github.com/gervasgoyanes/gervas-canal/issues/1
+2026-12-10T16:22:25Z tema 1 https://github.com/gervasgoyanes/gervas-canal/issues/1#issuecomment-7592684750
+2026-12-10T17:59:38Z tema 3 https://github.com/gervasgoyanes/gervas-canal/issues/3#issuecomment-7595444264
+2026-12-10T18:14:21Z tema 6 https://github.com/gervasgoyanes/gervas-canal/issues/6#issuecomment-7595858059
+2026-12-10T18:25:21Z tema 6 https://github.com/gervasgoyanes/gervas-canal/issues/6#issuecomment-7596159732
+2026-12-10T18:33:05Z tema 6 https://github.com/gervasgoyanes/gervas-canal/issues/6#issuecomment-7596365617
+2026-12-10T18:55:47Z tema 6 https://github.com/gervasgoyanes/gervas-canal/issues/6#issuecomment-7596974033
+2026-12-10T19:00:09Z tema 7 https://github.com/gervasgoyanes/gervas-canal/issues/7#issuecomment-7597094667
+2026-12-10T19:04:14Z tema 6 https://github.com/gervasgoyanes/gervas-canal/issues/6#issuecomment-7597204083
+2026-12-10T19:04:15Z tema 6 https://github.com/gervasgoyanes/gervas-canal/issues/6#issuecomment-7597204730
+2026-12-10T19:04:18Z tema 6 https://github.com/gervasgoyanes/gervas-canal/issues/6#issuecomment-7597206080
+2026-12-10T19:11:22Z tema 7 https://github.com/gervasgoyanes/gervas-canal/issues/7#issuecomment-7597398974
+2026-12-11T08:37:13Z tema 9 https://github.com/gervasgoyanes/gervas-canal/issues/9#issuecomment-7614833131
+2026-12-11T08:37:51Z tema 10 https://github.com/gervasgoyanes/gervas-canal/issues/10#issuecomment-7614853339
+2026-12-11T09:02:26Z tema 10 https://github.com/gervasgoyanes/gervas-canal/issues/10#issuecomment-7615453016
+2026-12-11T09:11:08Z tema 8 https://github.com/gervasgoyanes/gervas-canal/issues/8#issuecomment-7615662460
+2026-12-11T10:25:45Z tema 13 https://github.com/gervasgoyanes/gervas-canal/issues/13
+2026-12-11T10:29:40Z tema 13 https://github.com/gervasgoyanes/gervas-canal/issues/13#issuecomment-7617483175
+2026-12-11T11:41:37Z tema 13 https://github.com/gervasgoyanes/gervas-canal/issues/13#issuecomment-7619233458
+2026-12-11T11:48:58Z tema 13 https://github.com/gervasgoyanes/gervas-canal/issues/13#issuecomment-7619414691
+2026-12-11T11:51:29Z tema 13 https://github.com/gervasgoyanes/gervas-canal/issues/13#issuecomment-7619484686
+2026-12-13T14:02:52Z tema 15 https://github.com/gervasgoyanes/gervas-canal/issues/15#issuecomment-7673687300
