@@ -1,3 +1,5 @@
-2026-12-15T11:26:22Z-7733259477
-pendientes: 1
+2026-12-15T11:27:26Z-7733289844
+pendientes: 3
 2026-12-15T11:26:05Z tema 15 https://github.com/gervasgoyanes/gervas-canal/issues/15#issuecomment-7733259477
+2026-12-15T11:27:11Z tema 15 https://github.com/gervasgoyanes/gervas-canal/issues/15#issuecomment-7733289844
+2026-12-15T11:27:17Z tema 15 https://github.com/gervasgoyanes/gervas-canal/issues/15#issuecomment-7733292438
