@@ -1,5 +1,5 @@
-2026-12-15T00:02:55Z-7718169531
-pendientes: 28
+2026-12-15T07:54:59Z-7694560617
+pendientes: 26
 2026-12-13T17:49:32Z tema 15 https://github.com/gervasgoyanes/gervas-canal/issues/15#issuecomment-7677202731
 2026-12-13T18:13:27Z tema 15 https://github.com/gervasgoyanes/gervas-canal/issues/15#issuecomment-7677582333
 2026-12-13T18:20:34Z tema 15 https://github.com/gervasgoyanes/gervas-canal/issues/15#issuecomment-7677695755
@@ -26,5 +26,3 @@ pendientes: 28
 2026-12-14T09:53:44Z tema 25 https://github.com/gervasgoyanes/gervas-canal/issues/25#issuecomment-7694511820
 2026-12-14T09:53:45Z tema 15 https://github.com/gervasgoyanes/gervas-canal/issues/15#issuecomment-7694512652
 2026-12-14T09:55:21Z tema 15 https://github.com/gervasgoyanes/gervas-canal/issues/15#issuecomment-7694560617
-2026-12-14T17:48:53Z tema 15 https://github.com/gervasgoyanes/gervas-canal/issues/15#issuecomment-7708464190
-2026-12-15T00:02:41Z tema 15 https://github.com/gervasgoyanes/gervas-canal/issues/15#issuecomment-7718169531
