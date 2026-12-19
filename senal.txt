@@ -1,5 +1,6 @@
 2026-12-19T16:14:18Z-7870270486
-pendientes: 3
+pendientes: 4
 2026-12-19T16:06:40Z tema 39 https://github.com/gervasgoyanes/gervas-canal/issues/39#issuecomment-7870239235
 2026-12-19T16:08:46Z tema 37 https://github.com/gervasgoyanes/gervas-canal/issues/37#issuecomment-7870270486
 2026-12-19T16:13:37Z tema 41 https://github.com/gervasgoyanes/gervas-canal/issues/41#issuecomment-7870349213
+2026-12-19T16:16:15Z tema 41 https://github.com/gervasgoyanes/gervas-canal/issues/41#issuecomment-7870389917
